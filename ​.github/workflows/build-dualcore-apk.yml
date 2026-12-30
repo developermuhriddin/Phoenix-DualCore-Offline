@@ -50,7 +50,7 @@ jobs:
       - name: Build Core 2 (Sculta 3D Engine for Android ARM64)
         run: |
           # O'zingiz fork qilgan Sculta repozitoriy manzilini shu yerga qo'yishingiz mumkin
-          git clone --depth 1 https://github.com/sculta-3d/sculta.git || true
+          git clone --depth 1 https://github.com/developermuhriddin/sculta || true
           if [ -d "sculta" ]; then
             cd sculta
             cargo build --release --target aarch64-linux-android
